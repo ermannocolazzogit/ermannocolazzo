@@ -1,5 +1,9 @@
 # Decisioni e apprendimenti
 
+## Contenuti delle pagine di perizia — 24 dicembre 2026
+
+Problema: Search Console mostrava ricerche con "calligrafica" e "calligrafo", termini assenti dal sito, e le due pagine di servizio erano brevi. Decisione: ampliare le pagine esistenti senza creare nuove URL. Le domande in pagina non hanno markup FAQPage, che resta alla sola pagina FAQ. Valutare l'effetto dopo almeno 28 giorni di dati GSC successivi al deploy.
+
 ## Pulizia SEO post-audit — 16 novembre 2026
 
 Problema: l'audit ha rilevato cannibalizzazione interna (due H2 della homepage identici agli H1 delle pagine di servizio, mentre la homepage raccoglie 9 clic su 11), informative indicizzate che compaiono fra i risultati del sito e un asset da 729 KB inutilizzato. Decisione: correzioni minime e reversibili, senza toccare URL, title, canonical, dati strutturati o modulo. Le informative passano a `noindex, follow` e escono dalla sitemap; gli H2 della homepage diventano rimandi distinti. Non misurabile l'effetto prima di almeno 28 giorni di dati GSC successivi al deploy.

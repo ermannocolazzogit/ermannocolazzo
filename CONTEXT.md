@@ -1,6 +1,14 @@
 # Stato del progetto
 
-Ultimo aggiornamento: 16 novembre 2026.
+Ultimo aggiornamento: 24 dicembre 2026.
+
+## Ampliamento delle due pagine di perizia — 24 dicembre 2026
+
+- Riscritte `/perizie-grafologiche/` (perizia calligrafica, firma falsa, testamento olografo, disconoscimento, limiti, domande) e `/perizie-arti-grafiche/` (difetti, processi, colore e norme ISO, campioni, termini, domande). Cambiati title, description, H1, Open Graph e JSON-LD Service; URL, canonical, breadcrumb, iscrizioni e modulo invariati.
+- Aggiunto stile locale per link nel testo, elenchi e riquadro delle iscrizioni, che non aveva regole in `styles.css`.
+- Sitemap: `lastmod` al 24/12 per le sole due pagine. Nessuna affermazione di unicità reinserita.
+- Da rivedere periodicamente: riferimenti giuridici e norme ISO. Il riquadro sui termini di denuncia non risulta revisionato da un legale.
+- Rollback: revert del commit di questo intervento; base `c192d550c388e5a2b6c7807888608253c027e3cf`.
 
 ## Pulizia SEO dopo l'audit del 16 novembre 2026
 
